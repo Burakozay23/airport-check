@@ -1,12 +1,12 @@
-![Island Airport Security](images/cover.png)
+![Airport Check](images/cover.png)
 
-# Island Airport Security
+# Airport Check
 
 [English](README.md) | Türkçe
 
-Küçük, eski bir ada havalimanında güvenlik görevlisi olduğun mobil oyun. X-ray'e bak, valizleri ara, pasaportları kontrol et ve eski salonu düzgün bir havalimanına çevir.
+Küçük, eski bir havalimanında güvenlik görevlisi olduğun mobil oyun. X-ray'e bak, valizleri ara, pasaportları kontrol et ve eski salonu düzgün bir havalimanına çevir.
 
-> Oyun hâlâ yapılıyor ve Android telefonda deneniyor. "Island Airport Security" şimdilik çalışma adı. Yayınlanınca mağaza bağlantısı burada olacak.
+> Oyun hâlâ yapılıyor ve Android telefonda deneniyor. Yayınlanınca mağaza bağlantısı burada olacak.
 
 | | | |
 |:-:|:-:|:-:|

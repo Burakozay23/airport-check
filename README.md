@@ -1,12 +1,12 @@
-![Island Airport Security](images/cover.png)
+![Airport Check](images/cover.png)
 
-# Island Airport Security
+# Airport Check
 
 English | [Türkçe](README.tr.md)
 
-A mobile game about running security at a small, run-down island airport. Look through the X-ray, search bags, check passports and turn the old hall into a proper airport.
+A mobile game about running security at a small, run-down airport. Look through the X-ray, search bags, check passports and turn the old hall into a proper airport.
 
-> The game is still in development and is being tested on Android. "Island Airport Security" is a working title. The store link will be here when it is released.
+> The game is still in development and is being tested on Android. The store link will be here when it is released.
 
 | | | |
 |:-:|:-:|:-:|
