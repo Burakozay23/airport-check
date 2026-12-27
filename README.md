@@ -11,21 +11,46 @@
 
 <p align="center">
   <img src="images/google-play-en.webp" width="250" alt="Coming soon on Google Play">
-  &nbsp;
   <img src="images/app-store-en.webp" width="250" alt="Coming soon on the App Store">
 </p>
 
 ## A day at the airport
 
-| X-ray | Gate | Bag check |
-|:-:|:-:|:-:|
-| <img src="images/xray-en.webp" width="260" alt="A bag on the X-ray belt"> | <img src="images/gate-en.webp" width="260" alt="A passenger at the detector gate"> | <img src="images/bag-search-en.webp" width="260" alt="An open suitcase with its items sorted into trays"> |
-| Bags roll by. Tag the ones with something banned inside. | The detector beeps. Find out what is in their pockets. | Open the tagged bags and take out what is banned today. |
+<table>
+  <tr>
+    <th width="33%" align="center">X-ray</th>
+    <th width="33%" align="center">Gate</th>
+    <th width="33%" align="center">Bag check</th>
+  </tr>
+  <tr>
+    <td width="33%" align="center"><img src="images/xray-en.webp" width="100%" alt="A bag on the X-ray belt"></td>
+    <td width="33%" align="center"><img src="images/gate-en.webp" width="100%" alt="A passenger at the detector gate"></td>
+    <td width="33%" align="center"><img src="images/bag-search-en.webp" width="100%" alt="An open suitcase with its items sorted into trays"></td>
+  </tr>
+  <tr>
+    <td width="33%" align="center" valign="top">Bags roll by. Tag the ones with something banned inside.</td>
+    <td width="33%" align="center" valign="top">The detector beeps. Find out what is in their pockets.</td>
+    <td width="33%" align="center" valign="top">Open the tagged bags and take out what is banned today.</td>
+  </tr>
+</table>
 
-| Ticket desk | The envelope | The catalogue |
-|:-:|:-:|:-:|
-| <img src="images/ticket-en.webp" width="260" alt="A passport and a boarding pass on the desk"> | <img src="images/envelope-en.webp" width="260" alt="A passenger offers an envelope"> | <img src="images/catalogue-en.webp" width="260" alt="The equipment catalogue"> |
-| Compare the name, photo, date and country. Green stamp or red? | Some passengers would rather pay you. Taking it has a price. | Get paid, cover the bills and buy something for tomorrow. |
+<table>
+  <tr>
+    <th width="33%" align="center">Ticket desk</th>
+    <th width="33%" align="center">The envelope</th>
+    <th width="33%" align="center">The catalogue</th>
+  </tr>
+  <tr>
+    <td width="33%" align="center"><img src="images/ticket-en.webp" width="100%" alt="A passport and a boarding pass on the desk"></td>
+    <td width="33%" align="center"><img src="images/envelope-en.webp" width="100%" alt="A passenger offers an envelope"></td>
+    <td width="33%" align="center"><img src="images/catalogue-en.webp" width="100%" alt="The equipment catalogue"></td>
+  </tr>
+  <tr>
+    <td width="33%" align="center" valign="top">Compare the name, photo, date and country. Green stamp or red?</td>
+    <td width="33%" align="center" valign="top">Some passengers would rather pay you. Taking it has a price.</td>
+    <td width="33%" align="center" valign="top">Get paid, cover the bills and buy something for tomorrow.</td>
+  </tr>
+</table>
 
 ## From day 1 to day 22
 

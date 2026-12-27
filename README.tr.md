@@ -11,21 +11,46 @@
 
 <p align="center">
   <img src="images/google-play-tr.webp" width="250" alt="Yakında Google Play'de">
-  &nbsp;
   <img src="images/app-store-tr.webp" width="250" alt="Yakında App Store'da">
 </p>
 
 ## Havalimanında bir gün
 
-| X-ray | Kapı | Valiz arama |
-|:-:|:-:|:-:|
-| <img src="images/xray-tr.webp" width="260" alt="X-ray bandında bir valiz"> | <img src="images/gate-tr.webp" width="260" alt="Dedektör kapısında bir yolcu"> | <img src="images/bag-search-tr.webp" width="260" alt="Açık bir valiz ve kutulara ayrılmış eşyalar"> |
-| Valizler banttan geçer. İçinde yasak eşya olanı etiketle. | Dedektör öttü. Cebinde ne var, bul. | Etiketlediğin valizi aç, o gün yasak olanı çıkar. |
+<table>
+  <tr>
+    <th width="33%" align="center">X-ray</th>
+    <th width="33%" align="center">Kapı</th>
+    <th width="33%" align="center">Valiz arama</th>
+  </tr>
+  <tr>
+    <td width="33%" align="center"><img src="images/xray-tr.webp" width="100%" alt="X-ray bandında bir valiz"></td>
+    <td width="33%" align="center"><img src="images/gate-tr.webp" width="100%" alt="Dedektör kapısında bir yolcu"></td>
+    <td width="33%" align="center"><img src="images/bag-search-tr.webp" width="100%" alt="Açık bir valiz ve kutulara ayrılmış eşyalar"></td>
+  </tr>
+  <tr>
+    <td width="33%" align="center" valign="top">Valizler banttan geçer. İçinde yasak eşya olanı etiketle.</td>
+    <td width="33%" align="center" valign="top">Dedektör öttü. Cebinde ne var, bul.</td>
+    <td width="33%" align="center" valign="top">Etiketlediğin valizi aç, o gün yasak olanı çıkar.</td>
+  </tr>
+</table>
 
-| Bilet masası | Zarf | Katalog |
-|:-:|:-:|:-:|
-| <img src="images/ticket-tr.webp" width="260" alt="Masada bir pasaport ve uçak bileti"> | <img src="images/envelope-tr.webp" width="260" alt="Zarf uzatan bir yolcu"> | <img src="images/catalogue-tr.webp" width="260" alt="Malzeme kataloğu"> |
-| Adı, fotoğrafı, tarihi ve ülkeyi karşılaştır. Yeşil damga mı, kırmızı mı? | Bazı yolcular sana para vermeyi dener. Almanın bir bedeli var. | Paranı al, giderleri öde, yarın için yeni bir şey seç. |
+<table>
+  <tr>
+    <th width="33%" align="center">Bilet masası</th>
+    <th width="33%" align="center">Zarf</th>
+    <th width="33%" align="center">Katalog</th>
+  </tr>
+  <tr>
+    <td width="33%" align="center"><img src="images/ticket-tr.webp" width="100%" alt="Masada bir pasaport ve uçak bileti"></td>
+    <td width="33%" align="center"><img src="images/envelope-tr.webp" width="100%" alt="Zarf uzatan bir yolcu"></td>
+    <td width="33%" align="center"><img src="images/catalogue-tr.webp" width="100%" alt="Malzeme kataloğu"></td>
+  </tr>
+  <tr>
+    <td width="33%" align="center" valign="top">Adı, fotoğrafı, tarihi ve ülkeyi karşılaştır. Yeşil damga mı, kırmızı mı?</td>
+    <td width="33%" align="center" valign="top">Bazı yolcular sana para vermeyi dener. Almanın bir bedeli var.</td>
+    <td width="33%" align="center" valign="top">Paranı al, giderleri öde, yarın için yeni bir şey seç.</td>
+  </tr>
+</table>
 
 ## 1. günden 22. güne
 
